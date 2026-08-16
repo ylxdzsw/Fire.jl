@@ -1,3 +1,5 @@
+
+
 Fire.jl
 =======
 
@@ -48,7 +50,7 @@ $ julia example.jl --help
 Very Descriptive Doc String
 
 Positional Arguments:
-    str: AbstractString
+    message: AbstractString
     times: Integer (default: 3)
 
 Optional Arguments:
